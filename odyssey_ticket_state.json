@@ -2,78 +2,78 @@
   "15802092": {
     "date": "2026-12-10",
     "time": "9:45 AM",
-    "seats_available": 309,
+    "seats_available": 308,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802091": {
     "date": "2026-12-10",
     "time": "1:30 PM",
-    "seats_available": 272,
+    "seats_available": 257,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802095": {
     "date": "2026-12-11",
     "time": "10:00 AM",
-    "seats_available": 318,
+    "seats_available": 316,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802111": {
     "date": "2026-12-11",
     "time": "5:30 PM",
-    "seats_available": 261,
+    "seats_available": 243,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802101": {
     "date": "2026-12-12",
     "time": "10:00 AM",
-    "seats_available": 278,
+    "seats_available": 276,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802098": {
     "date": "2026-12-12",
     "time": "5:30 PM",
-    "seats_available": 213,
+    "seats_available": 208,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802102": {
     "date": "2026-12-13",
     "time": "1:45 PM",
-    "seats_available": 241,
+    "seats_available": 228,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802104": {
     "date": "2026-12-13",
     "time": "9:30 PM",
-    "seats_available": 314,
+    "seats_available": 308,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802107": {
     "date": "2026-12-14",
     "time": "10:00 AM",
-    "seats_available": 322,
+    "seats_available": 320,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802105": {
     "date": "2026-12-14",
     "time": "5:30 PM",
-    "seats_available": 287,
+    "seats_available": 277,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "15802108": {
     "date": "2026-12-15",
     "time": "1:15 PM",
-    "seats_available": 244,
+    "seats_available": 239,
     "alerted": true,
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   }
 }
