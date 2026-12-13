@@ -44,36 +44,36 @@
   "15802102": {
     "date": "2026-12-13",
     "time": "1:45 PM",
-    "seats_available": 131,
+    "seats_available": 82,
     "alerted": true,
-    "last_seen": "2026-12-12"
+    "last_seen": "2026-12-13"
   },
   "15802104": {
     "date": "2026-12-13",
     "time": "9:30 PM",
-    "seats_available": 228,
+    "seats_available": 223,
     "alerted": true,
-    "last_seen": "2026-12-12"
+    "last_seen": "2026-12-13"
   },
   "15802107": {
     "date": "2026-12-14",
     "time": "10:00 AM",
-    "seats_available": 279,
+    "seats_available": 276,
     "alerted": true,
-    "last_seen": "2026-12-12"
+    "last_seen": "2026-12-13"
   },
   "15802105": {
     "date": "2026-12-14",
     "time": "5:30 PM",
-    "seats_available": 197,
+    "seats_available": 192,
     "alerted": true,
-    "last_seen": "2026-12-12"
+    "last_seen": "2026-12-13"
   },
   "15802108": {
     "date": "2026-12-15",
     "time": "1:15 PM",
-    "seats_available": 165,
+    "seats_available": 156,
     "alerted": true,
-    "last_seen": "2026-12-12"
+    "last_seen": "2026-12-13"
   }
 }
